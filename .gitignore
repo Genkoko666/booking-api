@@ -20,6 +20,7 @@ __pycache__/
 # База данных
 *.db
 *.sqlite
+booking.db
 # Переменные окружения
 .env
 .env.*
